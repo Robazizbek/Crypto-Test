@@ -1,0 +1,128 @@
+$dark-bg: #1e1e1e;
+$text-color: #ffffff;
+$active-color: #ecbd75;
+$nav-dot-color: #3e3e3e;
+$active-bg-color: #332d20;
+
+.chartContainer {
+  color: $text-color;
+  padding: 20px 12px;
+}
+
+.chartHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.profit {
+  display: flex;
+  align-items: center;
+  font-size: 30px;
+  font-weight: 400;
+  gap: 8px;
+
+  .decimal {
+    color: rgba(255, 255, 255, 0.5);
+    font-weight: 400;
+  }
+
+  .procent {
+    font-size: 18px;
+    font-weight: 400;
+    color: rgba(151, 252, 166, 0.9);
+  }
+}
+
+.btns {
+  display: flex;
+  gap: 8px;
+
+  .btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 10px;
+    border-radius: 8px;
+    background-color: #222222;
+    cursor: pointer;
+    transition: background-color 0.2s;
+
+    &:hover {
+      background-color: #333333;
+    }
+
+    svg {
+      width: 20px;
+      height: 20px;
+      fill: $text-color;
+    }
+  }
+}
+
+.select {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding-top: 15px;
+}
+
+.timeframeSelector {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  border-radius: 10px;
+}
+
+.timeframe {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  color: $text-color;
+  font-size: 12px;
+  font-weight: 400;
+  padding: 8px 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  background-color: #2a2a2a;
+  transition: background-color 0.2s, color 0.2s;
+
+  &:hover {
+    opacity: 0.7;
+  }
+}
+
+.activeTimeframe {
+  background: linear-gradient(
+    90deg,
+    rgba(236, 189, 117, 0.1) 0%,
+    rgba(236, 102, 51, 0.1) 100%
+  );
+  color: $active-color;
+  padding: 8px 16px;
+}
+
+.navDots {
+  display: flex;
+  gap: 8px;
+  padding-top: 5px;
+}
+
+.navDot {
+  cursor: pointer;
+  width: 10px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: $nav-dot-color;
+  transition: all 0.2s;
+}
+
+.activeNavDot {
+  width: 25px;
+  background-color: $active-color;
+  border-radius: 10px;
+}

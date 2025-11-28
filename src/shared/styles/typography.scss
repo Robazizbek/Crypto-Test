@@ -1,0 +1,56 @@
+@import url("https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap");
+
+$typography: (
+  body: (
+    font-weight: 500,
+    font-style: normal,
+    font-size: 12px,
+    line-height: 1.4,
+    letter-spacing: 0,
+    color: #ffffff,
+  ),
+
+  heading: (
+    font-weight: 700,
+    font-style: normal,
+    font-size: 24px,
+    line-height: 1.2,
+    letter-spacing: 0,
+    color: #ffffff,
+  ),
+
+  select: (
+    font-weight: 500,
+    font-style: medium,
+    font-size: 12px,
+    line-height: 1.4,
+    letter-spacing: 0,
+  ),
+
+  connect-button: (
+    font-weight: 500,
+    font-style: normal,
+    font-size: 12px,
+    line-height: 1.4,
+    letter-spacing: 0,
+  ),
+
+  detail: (
+    font-weight: 500,
+    font-style: normal,
+    font-size: 12px,
+    line-height: 1.4,
+    letter-spacing: 0,
+  ),
+);
+
+@mixin typography($name) {
+  $style: map-get($typography, $name);
+  font-family: map-get($style, font-family);
+  font-weight: map-get($style, font-weight);
+  font-style: map-get($style, font-style);
+  font-size: map-get($style, font-size);
+  line-height: map-get($style, line-height);
+  letter-spacing: map-get($style, letter-spacing);
+  color: map-get($style, color);
+}
